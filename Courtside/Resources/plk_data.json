@@ -1,0 +1,2710 @@
+{
+ "source": "plk.pl",
+ "league": "PGE Basket Liga",
+ "season": "2026/27",
+ "generatedAt": "2026-11-26T09:46:32",
+ "club": {
+  "id": 101,
+  "name": "Arriva Lotto Twarde Pierniki Toruń"
+ },
+ "games": [
+  {
+   "id": 223463,
+   "round": "1 kolejka",
+   "date": "2026-10-03T15:00:00",
+   "home": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "away": {
+    "id": 943,
+    "name": "King Szczecin"
+   },
+   "isHome": true,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223463/arriva-lotto-twarde-pierniki-torun-vs-king-szczecin",
+   "score": "85:104"
+  },
+  {
+   "id": 223475,
+   "round": "2 kolejka",
+   "date": "2026-10-10T15:00:00",
+   "home": {
+    "id": 1490,
+    "name": "MKS Dąbrowa Górnicza"
+   },
+   "away": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "isHome": false,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223475/mks-dabrowa-gornicza-vs-arriva-lotto-twarde-pierniki-torun",
+   "score": "87:83"
+  },
+  {
+   "id": 223478,
+   "round": "3 kolejka",
+   "date": "2026-10-16T18:00:00",
+   "home": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "away": {
+    "id": 4162,
+    "name": "Enea Łaciate Astoria Bydgoszcz"
+   },
+   "isHome": true,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223478/arriva-lotto-twarde-pierniki-torun-vs-enea-laciate-astoria-bydgoszcz",
+   "score": "110:96"
+  },
+  {
+   "id": 223492,
+   "round": "4 kolejka",
+   "date": "2026-10-23T20:15:00",
+   "home": {
+    "id": 2310,
+    "name": "Euvic GTK Gliwice"
+   },
+   "away": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "isHome": false,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223492/euvic-gtk-gliwice-vs-arriva-lotto-twarde-pierniki-torun",
+   "score": "90:69"
+  },
+  {
+   "id": 223493,
+   "round": "5 kolejka",
+   "date": "2026-10-31T20:00:00",
+   "home": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "away": {
+    "id": 769,
+    "name": "Zastal Zielona Góra"
+   },
+   "isHome": true,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223493/arriva-lotto-twarde-pierniki-torun-vs-zastal-zielona-gora",
+   "score": "87:71"
+  },
+  {
+   "id": 223508,
+   "round": "6 kolejka",
+   "date": "2026-11-07T19:30:00",
+   "home": {
+    "id": 110,
+    "name": "WKS Śląsk Wrocław"
+   },
+   "away": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "isHome": false,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223508/wks-slask-wroclaw-vs-arriva-lotto-twarde-pierniki-torun",
+   "score": "81:76"
+  },
+  {
+   "id": 223510,
+   "round": "7 kolejka",
+   "date": "2026-11-14T15:00:00",
+   "home": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "away": {
+    "id": 112,
+    "name": "Energa Trefl Sopot"
+   },
+   "isHome": true,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223510/arriva-lotto-twarde-pierniki-torun-vs-energa-trefl-sopot",
+   "score": "106:76"
+  },
+  {
+   "id": 223523,
+   "round": "8 kolejka",
+   "date": "2026-11-21T12:30:00",
+   "home": {
+    "id": 22,
+    "name": "PGE Start Lublin"
+   },
+   "away": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "isHome": false,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223523/pge-start-lublin-vs-arriva-lotto-twarde-pierniki-torun",
+   "score": "94:101"
+  },
+  {
+   "id": 223527,
+   "round": "9 kolejka",
+   "date": "2026-12-04T18:00:00",
+   "home": {
+    "id": 11296,
+    "name": "Górnik Zamek Książ Wałbrzych"
+   },
+   "away": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "isHome": false,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223527/gornik-zamek-ksiaz-walbrzych-vs-arriva-lotto-twarde-pierniki-torun"
+  },
+  {
+   "id": 223538,
+   "round": "10 kolejka",
+   "date": "2026-12-11T20:15:00",
+   "home": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "away": {
+    "id": 8607,
+    "name": "Energa Czarni Słupsk"
+   },
+   "isHome": true,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223538/arriva-lotto-twarde-pierniki-torun-vs-energa-czarni-slupsk"
+  },
+  {
+   "id": 223544,
+   "round": "11 kolejka",
+   "date": "2026-12-19T15:00:00",
+   "home": {
+    "id": 11,
+    "name": "Legia Warszawa"
+   },
+   "away": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "isHome": false,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223544/legia-warszawa-vs-arriva-lotto-twarde-pierniki-torun"
+  },
+  {
+   "id": 223561,
+   "round": "13 kolejka",
+   "date": "2026-12-23T18:00:00",
+   "home": {
+    "id": 11309,
+    "name": "Tasomix Rosiek Stal Ostrów Wielkopolski"
+   },
+   "away": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "isHome": false,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223561/tasomix-rosiek-stal-ostrow-wielkopolski-vs-arriva-lotto-twarde-pierniki-torun"
+  },
+  {
+   "id": 223553,
+   "round": "12 kolejka",
+   "date": "2026-12-26T17:30:00",
+   "home": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "away": {
+    "id": 33,
+    "name": "Anwil Włocławek"
+   },
+   "isHome": true,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223553/arriva-lotto-twarde-pierniki-torun-vs-anwil-wloclawek"
+  },
+  {
+   "id": 223568,
+   "round": "14 kolejka",
+   "date": "2027-01-02T00:00:00",
+   "home": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "away": {
+    "id": 11257,
+    "name": "Dziki Warszawa"
+   },
+   "isHome": true,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223568/arriva-lotto-twarde-pierniki-torun-vs-dziki-warszawa"
+  },
+  {
+   "id": 223578,
+   "round": "15 kolejka",
+   "date": "2027-01-08T00:00:00",
+   "home": {
+    "id": 121,
+    "name": "AMW Arka Gdynia"
+   },
+   "away": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "isHome": false,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223578/amw-arka-gdynia-vs-arriva-lotto-twarde-pierniki-torun"
+  },
+  {
+   "id": 223582,
+   "round": "16 kolejka",
+   "date": "2027-01-16T00:00:00",
+   "home": {
+    "id": 11257,
+    "name": "Dziki Warszawa"
+   },
+   "away": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "isHome": false,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223582/dziki-warszawa-vs-arriva-lotto-twarde-pierniki-torun"
+  },
+  {
+   "id": 223596,
+   "round": "17 kolejka",
+   "date": "2027-01-22T00:00:00",
+   "home": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "away": {
+    "id": 22,
+    "name": "PGE Start Lublin"
+   },
+   "isHome": true,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223596/arriva-lotto-twarde-pierniki-torun-vs-pge-start-lublin"
+  },
+  {
+   "id": 223597,
+   "round": "18 kolejka",
+   "date": "2027-01-31T12:30:00",
+   "home": {
+    "id": 4162,
+    "name": "Enea Łaciate Astoria Bydgoszcz"
+   },
+   "away": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "isHome": false,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223597/enea-laciate-astoria-bydgoszcz-vs-arriva-lotto-twarde-pierniki-torun"
+  },
+  {
+   "id": 223612,
+   "round": "19 kolejka",
+   "date": "2027-02-06T00:00:00",
+   "home": {
+    "id": 943,
+    "name": "King Szczecin"
+   },
+   "away": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "isHome": false,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223612/king-szczecin-vs-arriva-lotto-twarde-pierniki-torun"
+  },
+  {
+   "id": 223614,
+   "round": "20 kolejka",
+   "date": "2027-02-11T00:00:00",
+   "home": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "away": {
+    "id": 110,
+    "name": "WKS Śląsk Wrocław"
+   },
+   "isHome": true,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223614/arriva-lotto-twarde-pierniki-torun-vs-wks-slask-wroclaw"
+  },
+  {
+   "id": 223627,
+   "round": "21 kolejka",
+   "date": "2027-03-08T00:00:00",
+   "home": {
+    "id": 8607,
+    "name": "Energa Czarni Słupsk"
+   },
+   "away": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "isHome": false,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223627/energa-czarni-slupsk-vs-arriva-lotto-twarde-pierniki-torun"
+  },
+  {
+   "id": 223631,
+   "round": "22 kolejka",
+   "date": "2027-03-14T00:00:00",
+   "home": {
+    "id": 33,
+    "name": "Anwil Włocławek"
+   },
+   "away": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "isHome": false,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223631/anwil-wloclawek-vs-arriva-lotto-twarde-pierniki-torun"
+  },
+  {
+   "id": 223642,
+   "round": "23 kolejka",
+   "date": "2027-03-20T00:00:00",
+   "home": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "away": {
+    "id": 121,
+    "name": "AMW Arka Gdynia"
+   },
+   "isHome": true,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223642/arriva-lotto-twarde-pierniki-torun-vs-amw-arka-gdynia"
+  },
+  {
+   "id": 223648,
+   "round": "24 kolejka",
+   "date": "2027-03-26T00:00:00",
+   "home": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "away": {
+    "id": 2310,
+    "name": "Euvic GTK Gliwice"
+   },
+   "isHome": true,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223648/arriva-lotto-twarde-pierniki-torun-vs-euvic-gtk-gliwice"
+  },
+  {
+   "id": 223657,
+   "round": "25 kolejka",
+   "date": "2027-04-04T00:00:00",
+   "home": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "away": {
+    "id": 11296,
+    "name": "Górnik Zamek Książ Wałbrzych"
+   },
+   "isHome": true,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223657/arriva-lotto-twarde-pierniki-torun-vs-gornik-zamek-ksiaz-walbrzych"
+  },
+  {
+   "id": 223665,
+   "round": "26 kolejka",
+   "date": "2027-04-09T00:00:00",
+   "home": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "away": {
+    "id": 1490,
+    "name": "MKS Dąbrowa Górnicza"
+   },
+   "isHome": true,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223665/arriva-lotto-twarde-pierniki-torun-vs-mks-dabrowa-gornicza"
+  },
+  {
+   "id": 223672,
+   "round": "27 kolejka",
+   "date": "2027-04-17T00:00:00",
+   "home": {
+    "id": 112,
+    "name": "Energa Trefl Sopot"
+   },
+   "away": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "isHome": false,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223672/energa-trefl-sopot-vs-arriva-lotto-twarde-pierniki-torun"
+  },
+  {
+   "id": 223682,
+   "round": "28 kolejka",
+   "date": "2027-04-23T00:00:00",
+   "home": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "away": {
+    "id": 11309,
+    "name": "Tasomix Rosiek Stal Ostrów Wielkopolski"
+   },
+   "isHome": true,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223682/arriva-lotto-twarde-pierniki-torun-vs-tasomix-rosiek-stal-ostrow-wielkopolski"
+  },
+  {
+   "id": 223687,
+   "round": "29 kolejka",
+   "date": "2027-05-02T00:00:00",
+   "home": {
+    "id": 769,
+    "name": "Zastal Zielona Góra"
+   },
+   "away": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "isHome": false,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223687/zastal-zielona-gora-vs-arriva-lotto-twarde-pierniki-torun"
+  },
+  {
+   "id": 223699,
+   "round": "30 kolejka",
+   "date": "2027-05-06T19:00:00",
+   "home": {
+    "id": 101,
+    "name": "Arriva Lotto Twarde Pierniki Toruń"
+   },
+   "away": {
+    "id": 11,
+    "name": "Legia Warszawa"
+   },
+   "isHome": true,
+   "timeTBD": false,
+   "url": "https://plk.pl/mecz/223699/arriva-lotto-twarde-pierniki-torun-vs-legia-warszawa"
+  }
+ ],
+ "teams": {
+  "11": {
+   "id": 11,
+   "name": "Legia Warszawa",
+   "coaches": [
+    {
+     "firstName": "Heiko",
+     "lastName": "Rannula",
+     "country": "Estonia",
+     "role": "Trener"
+    },
+    {
+     "firstName": "Maciej",
+     "lastName": "Jamrozik",
+     "country": "Polska",
+     "role": "Asystent trenera"
+    },
+    {
+     "firstName": "Maciej",
+     "lastName": "Jankowski",
+     "country": "Polska",
+     "role": "II Asystent trenera"
+    }
+   ],
+   "players": [
+    {
+     "firstName": "Jakub",
+     "lastName": "Andrzejewski",
+     "country": "Polska",
+     "number": 95,
+     "position": "rzucający",
+     "height": 190
+    },
+    {
+     "firstName": "Błażej",
+     "lastName": "Czapla",
+     "country": "Polska",
+     "number": 11,
+     "position": "rozgrywający",
+     "height": 190
+    },
+    {
+     "firstName": "Arguster",
+     "lastName": "Daniels Iv",
+     "country": "Stany Zjednoczone",
+     "number": 3,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 196
+    },
+    {
+     "firstName": "Zachary",
+     "lastName": "Freemantle",
+     "country": "Stany Zjednoczone",
+     "number": 32,
+     "position": "silny skrzydłowy",
+     "height": 205
+    },
+    {
+     "firstName": "György",
+     "lastName": "Golomán",
+     "country": "Węgry",
+     "number": 7,
+     "position": "środkowy",
+     "height": 208
+    },
+    {
+     "firstName": "Markus",
+     "lastName": "Ilver",
+     "country": "Estonia",
+     "number": 35,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 203
+    },
+    {
+     "firstName": "Wojciech",
+     "lastName": "Jasiewicz",
+     "country": "Polska",
+     "number": 12,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 195
+    },
+    {
+     "firstName": "Michał",
+     "lastName": "Kolenda",
+     "country": "Polska",
+     "number": 23,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 202
+    },
+    {
+     "firstName": "Dawid",
+     "lastName": "Niedziałkowski",
+     "country": "Polska",
+     "number": 2,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 202
+    },
+    {
+     "firstName": "Kuba",
+     "lastName": "Piśla",
+     "country": "Polska",
+     "number": 30,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 197
+    },
+    {
+     "firstName": "Patryk",
+     "lastName": "Redłowski",
+     "country": "Polska",
+     "number": 17,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 205
+    },
+    {
+     "firstName": "Wojciech",
+     "lastName": "Tomaszewski",
+     "country": "Polska",
+     "number": 5,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 196
+    },
+    {
+     "firstName": "Szymon",
+     "lastName": "Tomczak",
+     "country": "Polska",
+     "number": 18,
+     "position": "środkowy",
+     "height": 201
+    },
+    {
+     "firstName": "Antonio",
+     "lastName": "Vranković",
+     "country": "Chorwacja",
+     "number": 10,
+     "position": "środkowy",
+     "height": 213
+    },
+    {
+     "firstName": "Mathieu",
+     "lastName": "Wojciechowski",
+     "country": "Polska",
+     "number": 1,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 203
+    },
+    {
+     "firstName": "Kristers",
+     "lastName": "Zoriks",
+     "country": "Łotwa",
+     "number": 6,
+     "position": "rozgrywający",
+     "height": 192
+    }
+   ]
+  },
+  "22": {
+   "id": 22,
+   "name": "PGE Start Lublin",
+   "coaches": [
+    {
+     "firstName": "Wojciech",
+     "lastName": "Kamiński",
+     "country": "Polska",
+     "role": "Trener"
+    },
+    {
+     "firstName": "Michał",
+     "lastName": "Sikora",
+     "country": "Polska",
+     "role": "Asystent trenera"
+    },
+    {
+     "firstName": "Tobiasz",
+     "lastName": "Łukaszyk",
+     "country": "Polska",
+     "role": "II Asystent trenera"
+    }
+   ],
+   "players": [
+    {
+     "firstName": "Bartosz",
+     "lastName": "Ciechociński",
+     "country": "Polska",
+     "number": 10,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 203
+    },
+    {
+     "firstName": "Janari",
+     "lastName": "Jõesaar",
+     "country": "Estonia",
+     "number": 23,
+     "position": "niski skrzydłowy",
+     "height": 198
+    },
+    {
+     "firstName": "Patryk",
+     "lastName": "Kowalski",
+     "country": "Polska",
+     "number": 8,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 191
+    },
+    {
+     "firstName": "Grzegorz",
+     "lastName": "Kulka",
+     "country": "Polska",
+     "number": null,
+     "position": "silny skrzydłowy",
+     "height": 205
+    },
+    {
+     "firstName": "Jaizec",
+     "lastName": "Lottie",
+     "country": "Stany Zjednoczone",
+     "number": 4,
+     "position": "rozgrywający",
+     "height": 182
+    },
+    {
+     "firstName": "Anrijs",
+     "lastName": "Miśka",
+     "country": "Łotwa",
+     "number": 15,
+     "position": "silny skrzydłowy",
+     "height": 205
+    },
+    {
+     "firstName": "Bartłomiej",
+     "lastName": "Pelczar",
+     "country": "Polska",
+     "number": 7,
+     "position": "rozgrywający / rzucający",
+     "height": 190
+    },
+    {
+     "firstName": "Filip",
+     "lastName": "Put",
+     "country": "Polska",
+     "number": 21,
+     "position": "silny skrzydłowy",
+     "height": 201
+    },
+    {
+     "firstName": "Courtney",
+     "lastName": "Ramey",
+     "country": "Stany Zjednoczone",
+     "number": 3,
+     "position": "rozgrywający / rzucający",
+     "height": 190
+    },
+    {
+     "firstName": "Cezary",
+     "lastName": "Siergiej",
+     "country": "Polska",
+     "number": 5,
+     "position": "niski skrzydłowy",
+     "height": 202
+    },
+    {
+     "firstName": "Tahjon",
+     "lastName": "Starks",
+     "country": "Stany Zjednoczone",
+     "number": 6,
+     "position": "rozgrywający",
+     "height": 188
+    },
+    {
+     "firstName": "Matthias",
+     "lastName": "Tass",
+     "country": "Estonia",
+     "number": 13,
+     "position": "środkowy",
+     "height": 209
+    },
+    {
+     "firstName": "Lucas",
+     "lastName": "Williamson",
+     "country": "Stany Zjednoczone",
+     "number": 55,
+     "position": "rzucający",
+     "height": 192
+    }
+   ]
+  },
+  "33": {
+   "id": 33,
+   "name": "Anwil Włocławek",
+   "coaches": [
+    {
+     "firstName": "Vedran",
+     "lastName": "Bosnić",
+     "country": "Szwecja",
+     "role": "Trener"
+    },
+    {
+     "firstName": "Marcin",
+     "lastName": "Woźniak",
+     "country": "Polska",
+     "role": "Asystent trenera"
+    }
+   ],
+   "players": [
+    {
+     "firstName": "Adam",
+     "lastName": "Brenk",
+     "country": "Polska",
+     "number": 7,
+     "position": "rozgrywający / rzucający",
+     "height": 192
+    },
+    {
+     "firstName": "Deon",
+     "lastName": "Edwin",
+     "country": "Stany Zjednoczone",
+     "number": 6,
+     "position": "rozgrywający / rzucający",
+     "height": 192
+    },
+    {
+     "firstName": "Lennard",
+     "lastName": "Freeman",
+     "country": "Stany Zjednoczone",
+     "number": 5,
+     "position": "środkowy",
+     "height": 203
+    },
+    {
+     "firstName": "Samuel",
+     "lastName": "Hines Jr",
+     "country": "Stany Zjednoczone",
+     "number": 8,
+     "position": "niski skrzydłowy",
+     "height": 198
+    },
+    {
+     "firstName": "Emmanuel",
+     "lastName": "Lecomte",
+     "country": "Belgia",
+     "number": 20,
+     "position": "rozgrywający",
+     "height": 180
+    },
+    {
+     "firstName": "Bartosz",
+     "lastName": "Łazarski",
+     "country": "Polska",
+     "number": 11,
+     "position": "rozgrywający / rzucający",
+     "height": 193
+    },
+    {
+     "firstName": "Maciej",
+     "lastName": "Małachowski",
+     "country": "Polska",
+     "number": 3,
+     "position": "rozgrywający / rzucający",
+     "height": 185
+    },
+    {
+     "firstName": "Kacper",
+     "lastName": "Pabijan",
+     "country": "Polska",
+     "number": 21,
+     "position": "rzucający",
+     "height": 195
+    },
+    {
+     "firstName": "Dawid",
+     "lastName": "Słupiński",
+     "country": "Polska",
+     "number": 16,
+     "position": "środkowy",
+     "height": 206
+    },
+    {
+     "firstName": "Wiktor",
+     "lastName": "Szcześko",
+     "country": "Polska",
+     "number": 1,
+     "position": "środkowy",
+     "height": 209
+    },
+    {
+     "firstName": "Mateusz",
+     "lastName": "Szlachetka",
+     "country": "Polska",
+     "number": 4,
+     "position": "rozgrywający / rzucający",
+     "height": 196
+    },
+    {
+     "firstName": "Hans",
+     "lastName": "Vanwijn",
+     "country": "Belgia",
+     "number": 0,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 208
+    },
+    {
+     "firstName": "Szymon",
+     "lastName": "Wójcik",
+     "country": "Polska",
+     "number": 9,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 204
+    }
+   ]
+  },
+  "101": {
+   "id": 101,
+   "name": "Arriva Lotto Twarde Pierniki Toruń",
+   "coaches": [
+    {
+     "firstName": "Srdjan",
+     "lastName": "Subotić",
+     "country": "Chorwacja",
+     "role": "Trener"
+    },
+    {
+     "firstName": "Jarosław",
+     "lastName": "Zawadka",
+     "country": "Polska",
+     "role": "Asystent trenera"
+    },
+    {
+     "firstName": "Bartosz",
+     "lastName": "Diduszko",
+     "country": "Polska",
+     "role": "II Asystent trenera"
+    }
+   ],
+   "players": [
+    {
+     "firstName": "Isaiah",
+     "lastName": "Cousins",
+     "country": "Stany Zjednoczone",
+     "number": 1,
+     "position": "rozgrywający / rzucający",
+     "height": 192
+    },
+    {
+     "firstName": "Raymond",
+     "lastName": "Cowels III",
+     "country": "Stany Zjednoczone",
+     "number": 11,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 192
+    },
+    {
+     "firstName": "Viktor",
+     "lastName": "Gaddefors",
+     "country": "Szwecja",
+     "number": 18,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 201
+    },
+    {
+     "firstName": "Maciej",
+     "lastName": "Kenig",
+     "country": "Polska",
+     "number": 8,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 201
+    },
+    {
+     "firstName": "Kristaps",
+     "lastName": "Kilps",
+     "country": "Łotwa",
+     "number": 35,
+     "position": "rzucający",
+     "height": 194
+    },
+    {
+     "firstName": "Damian",
+     "lastName": "Kulig",
+     "country": "Polska",
+     "number": 77,
+     "position": "środkowy",
+     "height": 205
+    },
+    {
+     "firstName": "Hubert",
+     "lastName": "Lipiński",
+     "country": "Polska",
+     "number": 17,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 208
+    },
+    {
+     "firstName": "Maximilian",
+     "lastName": "Lipiński",
+     "country": "Polska",
+     "number": 10,
+     "position": "niski skrzydłowy",
+     "height": 188
+    },
+    {
+     "firstName": "Hubert",
+     "lastName": "Prokopowicz",
+     "country": "Polska",
+     "number": 27,
+     "position": "niski skrzydłowy",
+     "height": 195
+    },
+    {
+     "firstName": "Luka",
+     "lastName": "Sakota",
+     "country": "Chorwacja",
+     "number": 2,
+     "position": "rzucający",
+     "height": 198
+    },
+    {
+     "firstName": "Paweł",
+     "lastName": "Sowiński",
+     "country": "Polska",
+     "number": 6,
+     "position": "rozgrywający",
+     "height": 193
+    },
+    {
+     "firstName": "Jan",
+     "lastName": "Szumański",
+     "country": "Polska",
+     "number": 19,
+     "position": "niski skrzydłowy",
+     "height": 193
+    },
+    {
+     "firstName": "Bennett",
+     "lastName": "Vander Plas",
+     "country": "Stany Zjednoczone",
+     "number": 0,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 201
+    },
+    {
+     "firstName": "Maksymilian",
+     "lastName": "Wilczek",
+     "country": "Polska",
+     "number": 32,
+     "position": "niski skrzydłowy",
+     "height": 197
+    },
+    {
+     "firstName": "Mateusz",
+     "lastName": "Żebrowski",
+     "country": "Polska",
+     "number": 22,
+     "position": "rozgrywający / rzucający",
+     "height": 188
+    }
+   ]
+  },
+  "110": {
+   "id": 110,
+   "name": "WKS Śląsk Wrocław",
+   "coaches": [
+    {
+     "firstName": "Danny",
+     "lastName": "Franco",
+     "country": "Izrael",
+     "role": "Trener"
+    },
+    {
+     "firstName": "Jacek",
+     "lastName": "Winnicki",
+     "country": "Polska",
+     "role": "Asystent trenera"
+    },
+    {
+     "firstName": "Jakub",
+     "lastName": "Pendrakowski",
+     "country": "Polska",
+     "role": "II Asystent trenera"
+    }
+   ],
+   "players": [
+    {
+     "firstName": "Jared",
+     "lastName": "Coleman-Jones",
+     "country": "Stany Zjednoczone",
+     "number": 31,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 207
+    },
+    {
+     "firstName": "Błażej",
+     "lastName": "Czerniewicz",
+     "country": "Polska",
+     "number": 27,
+     "position": "rozgrywający / rzucający",
+     "height": 198
+    },
+    {
+     "firstName": "John",
+     "lastName": "Egbunu",
+     "country": "Nigeria",
+     "number": 15,
+     "position": "środkowy",
+     "height": 210
+    },
+    {
+     "firstName": "Anthony",
+     "lastName": "Hickey",
+     "country": "Stany Zjednoczone",
+     "number": 2,
+     "position": "rozgrywający / rzucający",
+     "height": 186
+    },
+    {
+     "firstName": "Błażej",
+     "lastName": "Kulikowski",
+     "country": "Polska",
+     "number": 11,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 197
+    },
+    {
+     "firstName": "Kyrell",
+     "lastName": "Luc",
+     "country": "Stany Zjednoczone",
+     "number": 4,
+     "position": "rozgrywający",
+     "height": 180
+    },
+    {
+     "firstName": "Isaih",
+     "lastName": "Moore",
+     "country": "Stany Zjednoczone",
+     "number": 13,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 205
+    },
+    {
+     "firstName": "Jakub",
+     "lastName": "Nizioł",
+     "country": "Polska",
+     "number": 35,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 201
+    },
+    {
+     "firstName": "Malik",
+     "lastName": "Parsons",
+     "country": "Stany Zjednoczone",
+     "number": 3,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 190
+    },
+    {
+     "firstName": "Patryk",
+     "lastName": "Pobuta",
+     "country": "Polska",
+     "number": 33,
+     "position": "rozgrywający / rzucający",
+     "height": 184
+    },
+    {
+     "firstName": "Devin",
+     "lastName": "Robinson",
+     "country": "Stany Zjednoczone",
+     "number": 5,
+     "position": "silny skrzydłowy",
+     "height": 205
+    },
+    {
+     "firstName": "Paul",
+     "lastName": "Scruggs",
+     "country": "Stany Zjednoczone",
+     "number": 10,
+     "position": "rozgrywający / rzucający",
+     "height": 193
+    },
+    {
+     "firstName": "Tymoteusz",
+     "lastName": "Sternicki",
+     "country": "Polska",
+     "number": 22,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 203
+    },
+    {
+     "firstName": "Adam",
+     "lastName": "Wilczek",
+     "country": "Polska",
+     "number": 34,
+     "position": "niski skrzydłowy",
+     "height": 198
+    },
+    {
+     "firstName": "Anthony",
+     "lastName": "Wrzeszcz",
+     "country": "",
+     "number": 8,
+     "position": "—",
+     "height": null
+    }
+   ]
+  },
+  "112": {
+   "id": 112,
+   "name": "Energa Trefl Sopot",
+   "coaches": [
+    {
+     "firstName": "Krzysztof",
+     "lastName": "Roszyk",
+     "country": "Polska",
+     "role": "Trener"
+    },
+    {
+     "firstName": "Radosław",
+     "lastName": "Soja",
+     "country": "Polska",
+     "role": "Asystent trenera"
+    }
+   ],
+   "players": [
+    {
+     "firstName": "Trey",
+     "lastName": "Anderson",
+     "country": "Stany Zjednoczone",
+     "number": 1,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 201
+    },
+    {
+     "firstName": "Perttu",
+     "lastName": "Blomgren",
+     "country": "Finlandia",
+     "number": 20,
+     "position": "rozgrywający / rzucający",
+     "height": 194
+    },
+    {
+     "firstName": "Carter",
+     "lastName": "Gilmore",
+     "country": "Stany Zjednoczone",
+     "number": 52,
+     "position": "silny skrzydłowy",
+     "height": 201
+    },
+    {
+     "firstName": "Malique",
+     "lastName": "Jacobs",
+     "country": "Stany Zjednoczone",
+     "number": 2,
+     "position": "rozgrywający / rzucający",
+     "height": 190
+    },
+    {
+     "firstName": "Szymon",
+     "lastName": "Kiejzik",
+     "country": "Polska",
+     "number": 3,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 196
+    },
+    {
+     "firstName": "Filip",
+     "lastName": "Łącz",
+     "country": "Polska",
+     "number": 5,
+     "position": "rozgrywający / rzucający",
+     "height": 188
+    },
+    {
+     "firstName": "Kacper",
+     "lastName": "Marchewka",
+     "country": "Polska",
+     "number": 9,
+     "position": "rzucający",
+     "height": 194
+    },
+    {
+     "firstName": "Michał",
+     "lastName": "Michalak",
+     "country": "Polska",
+     "number": 23,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 197
+    },
+    {
+     "firstName": "Karol",
+     "lastName": "Prochorowicz",
+     "country": "Polska",
+     "number": 24,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 205
+    },
+    {
+     "firstName": "Tobias",
+     "lastName": "Rotegard",
+     "country": "Norwegia",
+     "number": 33,
+     "position": "niski skrzydłowy",
+     "height": 201
+    },
+    {
+     "firstName": "Jakub",
+     "lastName": "Schenk",
+     "country": "Polska",
+     "number": 55,
+     "position": "rozgrywający",
+     "height": 185
+    },
+    {
+     "firstName": "Stefan",
+     "lastName": "Simanic",
+     "country": "Bośnia i Hercegowina",
+     "number": 12,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 207
+    },
+    {
+     "firstName": "Fabian",
+     "lastName": "Syrzycki",
+     "country": "Polska",
+     "number": 17,
+     "position": "środkowy",
+     "height": 209
+    },
+    {
+     "firstName": "David",
+     "lastName": "Twigg",
+     "country": "Polska",
+     "number": 15,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 214
+    },
+    {
+     "firstName": "Antoni",
+     "lastName": "Wardziński",
+     "country": "Polska",
+     "number": 14,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 204
+    },
+    {
+     "firstName": "Szymon",
+     "lastName": "Zapała",
+     "country": "Polska",
+     "number": 21,
+     "position": "środkowy",
+     "height": 211
+    }
+   ]
+  },
+  "121": {
+   "id": 121,
+   "name": "AMW Arka Gdynia",
+   "coaches": [
+    {
+     "firstName": "Mantas",
+     "lastName": "Cesnauskis",
+     "country": "Polska",
+     "role": "Trener"
+    },
+    {
+     "firstName": "Bartosz",
+     "lastName": "Sarzało",
+     "country": "Polska",
+     "role": "Asystent trenera"
+    },
+    {
+     "firstName": "Roman",
+     "lastName": "Tymański",
+     "country": "Polska",
+     "role": "Asystent trenera"
+    }
+   ],
+   "players": [
+    {
+     "firstName": "Oliwier",
+     "lastName": "Botorek",
+     "country": "Polska",
+     "number": 6,
+     "position": "niski skrzydłowy",
+     "height": 200
+    },
+    {
+     "firstName": "Jakub",
+     "lastName": "Garbacz",
+     "country": "Polska",
+     "number": 30,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 196
+    },
+    {
+     "firstName": "Filip",
+     "lastName": "Kowalczyk",
+     "country": "Polska",
+     "number": 14,
+     "position": "rozgrywający / rzucający",
+     "height": 192
+    },
+    {
+     "firstName": "Jaquan",
+     "lastName": "Lawrence",
+     "country": "Stany Zjednoczone",
+     "number": 40,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 205
+    },
+    {
+     "firstName": "Kamil",
+     "lastName": "Łączyński",
+     "country": "Polska",
+     "number": 9,
+     "position": "rozgrywający",
+     "height": 183
+    },
+    {
+     "firstName": "Aleksander",
+     "lastName": "Marcinkowski",
+     "country": "Polska",
+     "number": 3,
+     "position": "rozgrywający",
+     "height": 193
+    },
+    {
+     "firstName": "Michał",
+     "lastName": "Nagel",
+     "country": "Polska",
+     "number": 21,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 201
+    },
+    {
+     "firstName": "Jake",
+     "lastName": "O'Neil",
+     "country": "Stany Zjednoczone",
+     "number": 8,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 193
+    },
+    {
+     "firstName": "Stanisław",
+     "lastName": "Polaczuk",
+     "country": "Polska",
+     "number": 13,
+     "position": "rzucający / silny skrzydłowy",
+     "height": 197
+    },
+    {
+     "firstName": "Shiloh",
+     "lastName": "Robinson",
+     "country": "Stany Zjednoczone",
+     "number": 33,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 201
+    },
+    {
+     "firstName": "Alex",
+     "lastName": "Stein",
+     "country": "Stany Zjednoczone",
+     "number": 20,
+     "position": "rozgrywający / rzucający",
+     "height": 190
+    },
+    {
+     "firstName": "Kasper",
+     "lastName": "Suurorg",
+     "country": "Estonia",
+     "number": 11,
+     "position": "rozgrywający",
+     "height": 200
+    },
+    {
+     "firstName": "Mate",
+     "lastName": "Vucić",
+     "country": "Chorwacja",
+     "number": 10,
+     "position": "środkowy",
+     "height": 205
+    },
+    {
+     "firstName": "Kacper",
+     "lastName": "Zarzycki",
+     "country": "Polska",
+     "number": 50,
+     "position": "środkowy",
+     "height": 201
+    },
+    {
+     "firstName": "Jarosław",
+     "lastName": "Zyskowski",
+     "country": "Polska",
+     "number": 1,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 203
+    }
+   ]
+  },
+  "769": {
+   "id": 769,
+   "name": "Zastal Zielona Góra",
+   "coaches": [
+    {
+     "firstName": "Arkadiusz",
+     "lastName": "Miłoszewski",
+     "country": "Polska",
+     "role": "Trener"
+    },
+    {
+     "firstName": "Grzegorz",
+     "lastName": "Kukiełka",
+     "country": "Polska",
+     "role": "Asystent trenera"
+    }
+   ],
+   "players": [
+    {
+     "firstName": "Beau",
+     "lastName": "Beech Iii",
+     "country": "Stany Zjednoczone",
+     "number": 22,
+     "position": "silny skrzydłowy",
+     "height": 202
+    },
+    {
+     "firstName": "Veljko",
+     "lastName": "Brkić",
+     "country": "Serbia",
+     "number": 21,
+     "position": "środkowy",
+     "height": 206
+    },
+    {
+     "firstName": "Gauthier",
+     "lastName": "Denis",
+     "country": "Francja",
+     "number": 9,
+     "position": "niski skrzydłowy",
+     "height": 198
+    },
+    {
+     "firstName": "Jakub",
+     "lastName": "Galewski",
+     "country": "Polska",
+     "number": 1,
+     "position": "rozgrywający",
+     "height": 180
+    },
+    {
+     "firstName": "Conley",
+     "lastName": "Garrison",
+     "country": "Stany Zjednoczone",
+     "number": 0,
+     "position": "rozgrywający / rzucający",
+     "height": 185
+    },
+    {
+     "firstName": "Anthony",
+     "lastName": "Lewis",
+     "country": "Stany Zjednoczone",
+     "number": 12,
+     "position": "rzucający",
+     "height": 195
+    },
+    {
+     "firstName": "Sebastian",
+     "lastName": "Marciniak",
+     "country": "Polska",
+     "number": 11,
+     "position": "rozgrywający / rzucający",
+     "height": 190
+    },
+    {
+     "firstName": "Filip",
+     "lastName": "Matczak",
+     "country": "Polska",
+     "number": 8,
+     "position": "rozgrywający",
+     "height": 183
+    },
+    {
+     "firstName": "Andy",
+     "lastName": "Mazurczak",
+     "country": "Polska",
+     "number": 3,
+     "position": "rozgrywający",
+     "height": 184
+    },
+    {
+     "firstName": "Krzysztof",
+     "lastName": "Sulima",
+     "country": "Polska",
+     "number": 7,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 202
+    },
+    {
+     "firstName": "Trazarien",
+     "lastName": "White",
+     "country": "Stany Zjednoczone",
+     "number": 13,
+     "position": "niski skrzydłowy",
+     "height": 191
+    },
+    {
+     "firstName": "Jan",
+     "lastName": "Wójcik",
+     "country": "Polska",
+     "number": 25,
+     "position": "silny skrzydłowy",
+     "height": 207
+    }
+   ]
+  },
+  "943": {
+   "id": 943,
+   "name": "King Szczecin",
+   "coaches": [
+    {
+     "firstName": "Maciej",
+     "lastName": "Majcherek",
+     "country": "Polska",
+     "role": "Trener"
+    },
+    {
+     "firstName": "Carl",
+     "lastName": "Engstrom",
+     "country": "Szwecja",
+     "role": "Asystent trenera"
+    }
+   ],
+   "players": [
+    {
+     "firstName": "Alexandre",
+     "lastName": "Chassang",
+     "country": "Francja",
+     "number": 11,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 205
+    },
+    {
+     "firstName": "Maximillian",
+     "lastName": "Egner",
+     "country": "Polska",
+     "number": 14,
+     "position": "niski skrzydłowy",
+     "height": 202
+    },
+    {
+     "firstName": "Tomasz",
+     "lastName": "Gielo",
+     "country": "Polska",
+     "number": 12,
+     "position": "silny skrzydłowy",
+     "height": 205
+    },
+    {
+     "firstName": "Mateusz",
+     "lastName": "Kostrzewski",
+     "country": "Polska",
+     "number": 31,
+     "position": "silny skrzydłowy",
+     "height": 202
+    },
+    {
+     "firstName": "Antoni",
+     "lastName": "Majcherek",
+     "country": "Polska",
+     "number": 2,
+     "position": "rozgrywający",
+     "height": 194
+    },
+    {
+     "firstName": "Patrick",
+     "lastName": "McCaffery",
+     "country": "Stany Zjednoczone",
+     "number": 22,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 206
+    },
+    {
+     "firstName": "Zahir",
+     "lastName": "Porter",
+     "country": "Stany Zjednoczone",
+     "number": 0,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 198
+    },
+    {
+     "firstName": "Noah",
+     "lastName": "Reynolds",
+     "country": "Stany Zjednoczone",
+     "number": 21,
+     "position": "rozgrywający / rzucający",
+     "height": 191
+    },
+    {
+     "firstName": "Ondrej",
+     "lastName": "Sehnal",
+     "country": "Czechy",
+     "number": 19,
+     "position": "rozgrywający",
+     "height": 191
+    },
+    {
+     "firstName": "Jakub",
+     "lastName": "Ucieszyński",
+     "country": "Polska",
+     "number": 27,
+     "position": "rzucający",
+     "height": 195
+    },
+    {
+     "firstName": "Mikołaj",
+     "lastName": "Witliński",
+     "country": "Polska",
+     "number": 15,
+     "position": "środkowy",
+     "height": 208
+    },
+    {
+     "firstName": "Filip",
+     "lastName": "Woźniak",
+     "country": "Polska",
+     "number": 6,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 205
+    },
+    {
+     "firstName": "Przemysław",
+     "lastName": "Żołnierewicz",
+     "country": "Polska",
+     "number": 28,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 196
+    }
+   ]
+  },
+  "1490": {
+   "id": 1490,
+   "name": "MKS Dąbrowa Górnicza",
+   "coaches": [
+    {
+     "firstName": "Artur",
+     "lastName": "Gronek",
+     "country": "Polska",
+     "role": "Trener"
+    },
+    {
+     "firstName": "Maciej",
+     "lastName": "Raczyński",
+     "country": "Polska",
+     "role": "Asystent trenera"
+    },
+    {
+     "firstName": "Łukasz",
+     "lastName": "Szczypka",
+     "country": "Polska",
+     "role": "II Asystent trenera"
+    }
+   ],
+   "players": [
+    {
+     "firstName": "Kalib",
+     "lastName": "Boone",
+     "country": "Stany Zjednoczone",
+     "number": 22,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 205
+    },
+    {
+     "firstName": "Jordan",
+     "lastName": "Hall",
+     "country": "Stany Zjednoczone",
+     "number": 17,
+     "position": "rozgrywający / niski skrzydłowy",
+     "height": 203
+    },
+    {
+     "firstName": "Aundre",
+     "lastName": "Hyatt",
+     "country": "Stany Zjednoczone",
+     "number": 5,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 198
+    },
+    {
+     "firstName": "Dawid",
+     "lastName": "Jakubiec",
+     "country": "Polska",
+     "number": 9,
+     "position": "niski skrzydłowy",
+     "height": 197
+    },
+    {
+     "firstName": "Maksymilian",
+     "lastName": "Jęch",
+     "country": "Polska",
+     "number": 25,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 210
+    },
+    {
+     "firstName": "Daylen",
+     "lastName": "Kountz",
+     "country": "Stany Zjednoczone",
+     "number": 2,
+     "position": "rzucający",
+     "height": 193
+    },
+    {
+     "firstName": "Kyle",
+     "lastName": "Lofton",
+     "country": "Stany Zjednoczone",
+     "number": 0,
+     "position": "rozgrywający / rzucający",
+     "height": 191
+    },
+    {
+     "firstName": "Jakub",
+     "lastName": "Musiał",
+     "country": "Polska",
+     "number": 10,
+     "position": "rozgrywający",
+     "height": 186
+    },
+    {
+     "firstName": "Stanisław",
+     "lastName": "Musiałek",
+     "country": "Polska",
+     "number": 12,
+     "position": "rozgrywający",
+     "height": 192
+    },
+    {
+     "firstName": "Maciej",
+     "lastName": "Nagel",
+     "country": "Polska",
+     "number": 21,
+     "position": "środkowy",
+     "height": 205
+    },
+    {
+     "firstName": "Martin",
+     "lastName": "Peterka",
+     "country": "Czechy",
+     "number": 15,
+     "position": "silny skrzydłowy",
+     "height": 205
+    },
+    {
+     "firstName": "Marcin",
+     "lastName": "Piechowicz",
+     "country": "Polska",
+     "number": 4,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 198
+    },
+    {
+     "firstName": "Jakub",
+     "lastName": "Wojdała",
+     "country": "Polska",
+     "number": 1,
+     "position": "rozgrywający / rzucający",
+     "height": 194
+    },
+    {
+     "firstName": "Przemysław",
+     "lastName": "Wojdała",
+     "country": "Polska",
+     "number": 3,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 189
+    },
+    {
+     "firstName": "Marcin",
+     "lastName": "Woroniecki",
+     "country": "Polska",
+     "number": 77,
+     "position": "rozgrywający",
+     "height": 190
+    },
+    {
+     "firstName": "Nikodem",
+     "lastName": "Woźny",
+     "country": "Polska",
+     "number": 23,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 197
+    }
+   ]
+  },
+  "2310": {
+   "id": 2310,
+   "name": "Euvic GTK Gliwice",
+   "coaches": [
+    {
+     "firstName": "Nebojsa",
+     "lastName": "Vidic",
+     "country": "Serbia",
+     "role": "Trener"
+    },
+    {
+     "firstName": "Petar",
+     "lastName": "Zlatanovic",
+     "country": "Serbia",
+     "role": "Asystent trenera"
+    },
+    {
+     "firstName": "Radosław",
+     "lastName": "Ciosek",
+     "country": "Polska",
+     "role": "II Asystent trenera"
+    }
+   ],
+   "players": [
+    {
+     "firstName": "Kacper",
+     "lastName": "Gordon",
+     "country": "Polska",
+     "number": 7,
+     "position": "rozgrywający",
+     "height": 184
+    },
+    {
+     "firstName": "Justin",
+     "lastName": "Gray",
+     "country": "Stany Zjednoczone",
+     "number": 5,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 198
+    },
+    {
+     "firstName": "Maksymilian",
+     "lastName": "Leniec",
+     "country": "Polska",
+     "number": 0,
+     "position": "rozgrywający / rzucający",
+     "height": 194
+    },
+    {
+     "firstName": "Piotr",
+     "lastName": "Łosiak",
+     "country": "Polska",
+     "number": 11,
+     "position": "rozgrywający / rzucający",
+     "height": 187
+    },
+    {
+     "firstName": "Selton",
+     "lastName": "Miguel",
+     "country": "Angola",
+     "number": 1,
+     "position": "rzucający",
+     "height": 193
+    },
+    {
+     "firstName": "Kajetan",
+     "lastName": "Misztal",
+     "country": "Polska",
+     "number": 66,
+     "position": "środkowy",
+     "height": 206
+    },
+    {
+     "firstName": "Eric",
+     "lastName": "Nottage",
+     "country": "Stany Zjednoczone",
+     "number": 2,
+     "position": "rozgrywający",
+     "height": 186
+    },
+    {
+     "firstName": "Benjamin",
+     "lastName": "Schwieger",
+     "country": "Stany Zjednoczone",
+     "number": 3,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 203
+    },
+    {
+     "firstName": "Anthony",
+     "lastName": "Smith",
+     "country": "Stany Zjednoczone",
+     "number": 24,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 201
+    },
+    {
+     "firstName": "Milan",
+     "lastName": "Suskavcevic",
+     "country": "Czarnogóra",
+     "number": 10,
+     "position": "środkowy",
+     "height": 211
+    },
+    {
+     "firstName": "Miłosz",
+     "lastName": "Szul",
+     "country": "Polska",
+     "number": 6,
+     "position": "rozgrywający / rzucający",
+     "height": 187
+    },
+    {
+     "firstName": "Marcel",
+     "lastName": "Walczuk",
+     "country": "Polska",
+     "number": 4,
+     "position": "rzucający",
+     "height": 194
+    },
+    {
+     "firstName": "Dominik",
+     "lastName": "Wilczek",
+     "country": "Polska",
+     "number": 9,
+     "position": "rzucający",
+     "height": 194
+    }
+   ]
+  },
+  "4162": {
+   "id": 4162,
+   "name": "Enea Łaciate Astoria Bydgoszcz",
+   "coaches": [
+    {
+     "firstName": "Anders",
+     "lastName": "Sommer",
+     "country": "Polska",
+     "role": "Trener"
+    },
+    {
+     "firstName": "Marek",
+     "lastName": "Zapałowski",
+     "country": "Polska",
+     "role": "Asystent trenera"
+    },
+    {
+     "firstName": "Grzegorz",
+     "lastName": "Skiba",
+     "country": "Polska",
+     "role": "II Asystent trenera"
+    }
+   ],
+   "players": [
+    {
+     "firstName": "Denzel",
+     "lastName": "Andersson",
+     "country": "Szwecja",
+     "number": 5,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 204
+    },
+    {
+     "firstName": "David",
+     "lastName": "Brembly",
+     "country": "Polska",
+     "number": 8,
+     "position": "niski skrzydłowy",
+     "height": 196
+    },
+    {
+     "firstName": "Wojciech",
+     "lastName": "Dzierżak",
+     "country": "Polska",
+     "number": 1,
+     "position": "rozgrywający",
+     "height": 185
+    },
+    {
+     "firstName": "Mikołaj",
+     "lastName": "Kachelski",
+     "country": "Polska",
+     "number": 3,
+     "position": "niski skrzydłowy",
+     "height": 198
+    },
+    {
+     "firstName": "Karol",
+     "lastName": "Kamiński",
+     "country": "Polska",
+     "number": 11,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 195
+    },
+    {
+     "firstName": "Martyce",
+     "lastName": "Kimbrough",
+     "country": "Stany Zjednoczone",
+     "number": 14,
+     "position": "rozgrywający",
+     "height": 185
+    },
+    {
+     "firstName": "Kacper",
+     "lastName": "Kłaczek",
+     "country": "Polska",
+     "number": 66,
+     "position": "niski skrzydłowy",
+     "height": 204
+    },
+    {
+     "firstName": "Marcin",
+     "lastName": "Nowakowski",
+     "country": "Polska",
+     "number": 55,
+     "position": "rozgrywający",
+     "height": 184
+    },
+    {
+     "firstName": "Jordan",
+     "lastName": "Ogundiran",
+     "country": "Stany Zjednoczone",
+     "number": 0,
+     "position": "rozgrywający",
+     "height": 180
+    },
+    {
+     "firstName": "Bartosz",
+     "lastName": "Ptak",
+     "country": "Polska",
+     "number": 21,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 200
+    },
+    {
+     "firstName": "Jayden",
+     "lastName": "Taylor",
+     "country": "Stany Zjednoczone",
+     "number": 9,
+     "position": "rzucający",
+     "height": 193
+    },
+    {
+     "firstName": "Jalen",
+     "lastName": "Thomas",
+     "country": "Stany Zjednoczone",
+     "number": 2,
+     "position": "środkowy",
+     "height": 207
+    },
+    {
+     "firstName": "Hugo",
+     "lastName": "Toom",
+     "country": "Estonia",
+     "number": 44,
+     "position": "niski skrzydłowy",
+     "height": 200
+    },
+    {
+     "firstName": "Piotr",
+     "lastName": "Wińkowski",
+     "country": "Polska",
+     "number": 23,
+     "position": "środkowy",
+     "height": 207
+    }
+   ]
+  },
+  "8607": {
+   "id": 8607,
+   "name": "Energa Czarni Słupsk",
+   "coaches": [
+    {
+     "firstName": "Krzysztof",
+     "lastName": "Szablowski",
+     "country": "Polska",
+     "role": "Trener"
+    },
+    {
+     "firstName": "Łukasz",
+     "lastName": "Seweryn",
+     "country": "Polska",
+     "role": "Asystent trenera"
+    }
+   ],
+   "players": [
+    {
+     "firstName": "Kacper",
+     "lastName": "Borowski",
+     "country": "Polska",
+     "number": 13,
+     "position": "środkowy",
+     "height": 205
+    },
+    {
+     "firstName": "Robert",
+     "lastName": "Carpenter IV",
+     "country": "Stany Zjednoczone",
+     "number": 21,
+     "position": "silny skrzydłowy",
+     "height": 202
+    },
+    {
+     "firstName": "Tyler",
+     "lastName": "Cheese",
+     "country": "Stany Zjednoczone",
+     "number": 4,
+     "position": "rzucający",
+     "height": 194
+    },
+    {
+     "firstName": "Dorde",
+     "lastName": "Dimitrijevic",
+     "country": "Serbia",
+     "number": 5,
+     "position": "rozgrywający",
+     "height": 188
+    },
+    {
+     "firstName": "Dominic",
+     "lastName": "Green",
+     "country": "Stany Zjednoczone",
+     "number": 1,
+     "position": "niski skrzydłowy",
+     "height": 198
+    },
+    {
+     "firstName": "Dominik",
+     "lastName": "Grudziński",
+     "country": "Polska",
+     "number": 25,
+     "position": "silny skrzydłowy",
+     "height": 206
+    },
+    {
+     "firstName": "Aleksander",
+     "lastName": "Kornacki",
+     "country": "Polska",
+     "number": 34,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 210
+    },
+    {
+     "firstName": "Maksymilian",
+     "lastName": "Maćkowiak",
+     "country": "Polska",
+     "number": 8,
+     "position": "niski skrzydłowy",
+     "height": 194
+    },
+    {
+     "firstName": "Mason",
+     "lastName": "Madsen",
+     "country": "Stany Zjednoczone",
+     "number": 45,
+     "position": "rzucający",
+     "height": 192
+    },
+    {
+     "firstName": "Filip",
+     "lastName": "Mazur",
+     "country": "Polska",
+     "number": 7,
+     "position": "rzucający",
+     "height": 183
+    },
+    {
+     "firstName": "Igor",
+     "lastName": "Mazur",
+     "country": "Polska",
+     "number": 17,
+     "position": "rzucający",
+     "height": 184
+    },
+    {
+     "firstName": "Jan",
+     "lastName": "Pluta",
+     "country": "Polska",
+     "number": 12,
+     "position": "silny skrzydłowy",
+     "height": 195
+    },
+    {
+     "firstName": "Demond",
+     "lastName": "Robinson Jr",
+     "country": "Stany Zjednoczone",
+     "number": 0,
+     "position": "środkowy",
+     "height": 205
+    },
+    {
+     "firstName": "Daniel",
+     "lastName": "Słomczyński",
+     "country": "Polska",
+     "number": 23,
+     "position": "rzucający",
+     "height": 191
+    },
+    {
+     "firstName": "Jakub",
+     "lastName": "Stupnicki",
+     "country": "Polska",
+     "number": 2,
+     "position": "rozgrywający",
+     "height": 184
+    },
+    {
+     "firstName": "Keevan",
+     "lastName": "Veinot",
+     "country": "Kanada",
+     "number": 26,
+     "position": "rzucający",
+     "height": 193
+    }
+   ]
+  },
+  "11257": {
+   "id": 11257,
+   "name": "Dziki Warszawa",
+   "coaches": [
+    {
+     "firstName": "Marco",
+     "lastName": "Legovich",
+     "country": "Włochy",
+     "role": "Trener"
+    }
+   ],
+   "players": [
+    {
+     "firstName": "Timothy",
+     "lastName": "Adetukasi",
+     "country": "Wielka Brytania",
+     "number": 22,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 198
+    },
+    {
+     "firstName": "Michał",
+     "lastName": "Aleksandrowicz",
+     "country": "Polska",
+     "number": 5,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 192
+    },
+    {
+     "firstName": "Makai",
+     "lastName": "Ashton",
+     "country": "Stany Zjednoczone",
+     "number": 2,
+     "position": "rozgrywający",
+     "height": 192
+    },
+    {
+     "firstName": "Łukasz",
+     "lastName": "Frąckiewicz",
+     "country": "Polska",
+     "number": 45,
+     "position": "środkowy",
+     "height": 205
+    },
+    {
+     "firstName": "Piotr",
+     "lastName": "Gałązka",
+     "country": "Polska",
+     "number": 25,
+     "position": "rozgrywający / rzucający",
+     "height": 189
+    },
+    {
+     "firstName": "Joseph",
+     "lastName": "Girard III",
+     "country": "Stany Zjednoczone",
+     "number": 3,
+     "position": "rzucający",
+     "height": 186
+    },
+    {
+     "firstName": "Quanterrius",
+     "lastName": "Jackson",
+     "country": "Stany Zjednoczone",
+     "number": 13,
+     "position": "rzucający",
+     "height": 193
+    },
+    {
+     "firstName": "Michał",
+     "lastName": "Jasiński",
+     "country": "Polska",
+     "number": null,
+     "position": "rzucający",
+     "height": 189
+    },
+    {
+     "firstName": "Grzegorz",
+     "lastName": "Kamiński",
+     "country": "Polska",
+     "number": 11,
+     "position": "niski skrzydłowy",
+     "height": 198
+    },
+    {
+     "firstName": "Krzysztof",
+     "lastName": "Kempa",
+     "country": "Polska",
+     "number": 8,
+     "position": "silny skrzydłowy",
+     "height": 206
+    },
+    {
+     "firstName": "Michał",
+     "lastName": "Krasuski",
+     "country": "Polska",
+     "number": 21,
+     "position": "niski skrzydłowy",
+     "height": 198
+    },
+    {
+     "firstName": "Austin",
+     "lastName": "Luke",
+     "country": "Stany Zjednoczone",
+     "number": 1,
+     "position": "rozgrywający",
+     "height": 194
+    },
+    {
+     "firstName": "Benjamin",
+     "lastName": "Obem",
+     "country": "Polska",
+     "number": null,
+     "position": "niski skrzydłowy",
+     "height": 198
+    },
+    {
+     "firstName": "OsunBowale",
+     "lastName": "Osunniyi",
+     "country": "Stany Zjednoczone",
+     "number": 23,
+     "position": "środkowy",
+     "height": 208
+    },
+    {
+     "firstName": "Gustaw",
+     "lastName": "Przybylski",
+     "country": "Polska",
+     "number": null,
+     "position": "rozgrywający / rzucający",
+     "height": 185
+    },
+    {
+     "firstName": "Rivaldo",
+     "lastName": "Soares",
+     "country": "Stany Zjednoczone",
+     "number": 4,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 201
+    },
+    {
+     "firstName": "Julian",
+     "lastName": "Sosna",
+     "country": "Polska",
+     "number": 12,
+     "position": "niski skrzydłowy",
+     "height": 196
+    },
+    {
+     "firstName": "Zane",
+     "lastName": "Waterman",
+     "country": "Stany Zjednoczone",
+     "number": 24,
+     "position": "silny skrzydłowy",
+     "height": 206
+    }
+   ]
+  },
+  "11296": {
+   "id": 11296,
+   "name": "Górnik Zamek Książ Wałbrzych",
+   "coaches": [
+    {
+     "firstName": "Andrzej",
+     "lastName": "Adamek",
+     "country": "Polska",
+     "role": "Trener"
+    },
+    {
+     "firstName": "Zoran",
+     "lastName": "Carapic",
+     "country": "Serbia",
+     "role": "Asystent trenera"
+    },
+    {
+     "firstName": "Adrian",
+     "lastName": "Mroczek - Truskowski",
+     "country": "Polska",
+     "role": "II Asystent trenera"
+    }
+   ],
+   "players": [
+    {
+     "firstName": "Leemet",
+     "lastName": "Bockler",
+     "country": "Estonia",
+     "number": 11,
+     "position": "niski skrzydłowy",
+     "height": 198
+    },
+    {
+     "firstName": "Maciej",
+     "lastName": "Bojanowski",
+     "country": "Polska",
+     "number": 21,
+     "position": "niski skrzydłowy",
+     "height": 200
+    },
+    {
+     "firstName": "Ronald",
+     "lastName": "Curry JR",
+     "country": "Stany Zjednoczone",
+     "number": 2,
+     "position": "rozgrywający / rzucający",
+     "height": 190
+    },
+    {
+     "firstName": "Trey",
+     "lastName": "Diggs",
+     "country": "Stany Zjednoczone",
+     "number": 7,
+     "position": "rzucający",
+     "height": 198
+    },
+    {
+     "firstName": "Filip",
+     "lastName": "Drzazga",
+     "country": "Polska",
+     "number": 27,
+     "position": "rzucający",
+     "height": 185
+    },
+    {
+     "firstName": "Kenneth",
+     "lastName": "Goins",
+     "country": "Stany Zjednoczone",
+     "number": 33,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 201
+    },
+    {
+     "firstName": "Maksymilian",
+     "lastName": "Karwik",
+     "country": "Polska",
+     "number": 20,
+     "position": "środkowy",
+     "height": 207
+    },
+    {
+     "firstName": "Michał",
+     "lastName": "Nowakowski",
+     "country": "Polska",
+     "number": 25,
+     "position": "silny skrzydłowy",
+     "height": 202
+    },
+    {
+     "firstName": "Maciej",
+     "lastName": "Puchalski",
+     "country": "Polska",
+     "number": 23,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 205
+    },
+    {
+     "firstName": "Adam",
+     "lastName": "Rohosy Jr",
+     "country": "Stany Zjednoczone",
+     "number": 8,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 206
+    },
+    {
+     "firstName": "Michaelyn",
+     "lastName": "Scott",
+     "country": "Stany Zjednoczone",
+     "number": 1,
+     "position": "rozgrywający",
+     "height": 188
+    },
+    {
+     "firstName": "Soprano",
+     "lastName": "Szelążek",
+     "country": "Polska",
+     "number": 0,
+     "position": "niski skrzydłowy",
+     "height": 201
+    },
+    {
+     "firstName": "Dariusz",
+     "lastName": "Wyka",
+     "country": "Polska",
+     "number": 0,
+     "position": "środkowy",
+     "height": 209
+    }
+   ]
+  },
+  "11309": {
+   "id": 11309,
+   "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
+   "coaches": [
+    {
+     "firstName": "Andrzej",
+     "lastName": "Urban",
+     "country": "Polska",
+     "role": "Trener"
+    },
+    {
+     "firstName": "Konrad",
+     "lastName": "Kaźmierczyk",
+     "country": "Polska",
+     "role": "Asystent trenera"
+    }
+   ],
+   "players": [
+    {
+     "firstName": "Joshua",
+     "lastName": "Ashaolu",
+     "country": "Polska",
+     "number": 23,
+     "position": "rozgrywający / rzucający",
+     "height": 181
+    },
+    {
+     "firstName": "Jared",
+     "lastName": "Billups",
+     "country": "Stany Zjednoczone",
+     "number": 1,
+     "position": "niski skrzydłowy",
+     "height": 196
+    },
+    {
+     "firstName": "Vyacheslav",
+     "lastName": "Bobrov",
+     "country": "Ukraina",
+     "number": 67,
+     "position": "silny skrzydłowy / środkowy",
+     "height": 203
+    },
+    {
+     "firstName": "Nikodem",
+     "lastName": "Czoska",
+     "country": "Polska",
+     "number": 8,
+     "position": "silny skrzydłowy",
+     "height": 203
+    },
+    {
+     "firstName": "Radovan",
+     "lastName": "Đoković",
+     "country": "Chorwacja",
+     "number": 5,
+     "position": "rzucający",
+     "height": 197
+    },
+    {
+     "firstName": "Daniel",
+     "lastName": "Gołębiowski",
+     "country": "Polska",
+     "number": 6,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 195
+    },
+    {
+     "firstName": "Jaylin",
+     "lastName": "Hunter",
+     "country": "Stany Zjednoczone",
+     "number": 12,
+     "position": "rozgrywający",
+     "height": 183
+    },
+    {
+     "firstName": "Tajion",
+     "lastName": "Jones",
+     "country": "Stany Zjednoczone",
+     "number": 3,
+     "position": "rzucający",
+     "height": 196
+    },
+    {
+     "firstName": "Karl",
+     "lastName": "Lips",
+     "country": "Estonia",
+     "number": 9,
+     "position": "niski skrzydłowy",
+     "height": 203
+    },
+    {
+     "firstName": "Jakub",
+     "lastName": "Parzeński",
+     "country": "Polska",
+     "number": 41,
+     "position": "środkowy",
+     "height": 212
+    },
+    {
+     "firstName": "Szymon",
+     "lastName": "Soszyński",
+     "country": "Polska",
+     "number": 14,
+     "position": "rzucający",
+     "height": 193
+    },
+    {
+     "firstName": "Aleksander",
+     "lastName": "Wiśniewski",
+     "country": "Polska",
+     "number": 2,
+     "position": "rozgrywający / rzucający",
+     "height": 192
+    }
+   ]
+  }
+ }
+}

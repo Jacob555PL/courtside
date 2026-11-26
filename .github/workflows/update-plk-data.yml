@@ -1,0 +1,31 @@
+# Co tydzień (i na żądanie) odświeża terminarz i składy z plk.pl.
+name: Update PLK data
+
+on:
+  schedule:
+    - cron: "23 5 * * 1"   # poniedziałek ~6:23 czasu polskiego
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Scrape plk.pl
+        run: python3 tools/plk_scraper.py --out Courtside/Resources/plk_data.json
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- Courtside/Resources/plk_data.json; then
+            echo "Bez zmian"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Courtside/Resources/plk_data.json
+          git commit -m "Aktualizacja danych PLK"
+          git push

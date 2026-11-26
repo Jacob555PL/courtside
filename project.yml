@@ -1,0 +1,28 @@
+name: Courtside
+options:
+  bundleIdPrefix: pl.courtside
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  Courtside:
+    type: application
+    platform: iOS
+    sources:
+      - path: Courtside
+        excludes:
+          - "Info.plist"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: pl.courtside.live
+        INFOPLIST_FILE: Courtside/Info.plist
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+        # Wpisz tu swój Team ID albo wybierz zespół w Xcode (Signing & Capabilities)
+        DEVELOPMENT_TEAM: ""
+        SWIFT_STRICT_CONCURRENCY: minimal

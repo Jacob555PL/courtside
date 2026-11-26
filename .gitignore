@@ -1,0 +1,8 @@
+# Xcode (projekt generuje XcodeGen)
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+build/
+.DS_Store
+__pycache__/
