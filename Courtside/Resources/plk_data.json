@@ -2,7 +2,7 @@
  "source": "plk.pl",
  "league": "PGE Basket Liga",
  "season": "2026/27",
- "generatedAt": "2026-11-30T06:42:49",
+ "generatedAt": "2026-12-07T06:43:40",
  "club": {
   "id": 101,
   "name": "Arriva Lotto Twarde Pierniki Toruń"
@@ -158,7 +158,8 @@
    },
    "isHome": false,
    "timeTBD": false,
-   "url": "https://plk.pl/mecz/223527/gornik-zamek-ksiaz-walbrzych-vs-arriva-lotto-twarde-pierniki-torun"
+   "url": "https://plk.pl/mecz/223527/gornik-zamek-ksiaz-walbrzych-vs-arriva-lotto-twarde-pierniki-torun",
+   "score": "102:72"
   },
   {
    "id": 223538,
@@ -579,6 +580,14 @@
      "height": 195
     },
     {
+     "firstName": "Rubin",
+     "lastName": "Jones",
+     "country": "Stany Zjednoczone",
+     "number": 15,
+     "position": "rozgrywający",
+     "height": 192
+    },
+    {
      "firstName": "Michał",
      "lastName": "Kolenda",
      "country": "Polska",
@@ -704,7 +713,7 @@
      "firstName": "Grzegorz",
      "lastName": "Kulka",
      "country": "Polska",
-     "number": null,
+     "number": 14,
      "position": "silny skrzydłowy",
      "height": 205
     },
@@ -817,6 +826,14 @@
      "height": 192
     },
     {
+     "firstName": "Jackson",
+     "lastName": "Forrest",
+     "country": "Stany Zjednoczone",
+     "number": 24,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 196
+    },
+    {
      "firstName": "Lennard",
      "lastName": "Freeman",
      "country": "Stany Zjednoczone",
@@ -889,11 +906,11 @@
      "height": 196
     },
     {
-     "firstName": "Hans",
-     "lastName": "Vanwijn",
-     "country": "Belgia",
-     "number": 0,
-     "position": "silny skrzydłowy / środkowy",
+     "firstName": "Khalid",
+     "lastName": "Thomas",
+     "country": "Stany Zjednoczone",
+     "number": 23,
+     "position": "silny skrzydłowy",
      "height": 208
     },
     {
@@ -936,14 +953,6 @@
      "country": "Stany Zjednoczone",
      "number": 1,
      "position": "rozgrywający / rzucający",
-     "height": 192
-    },
-    {
-     "firstName": "Raymond",
-     "lastName": "Cowels III",
-     "country": "Stany Zjednoczone",
-     "number": 11,
-     "position": "rzucający / niski skrzydłowy",
      "height": 192
     },
     {
@@ -993,6 +1002,14 @@
      "number": 10,
      "position": "niski skrzydłowy",
      "height": 188
+    },
+    {
+     "firstName": "Osayimwen",
+     "lastName": "Osifo",
+     "country": "Republika Południowej Afryki",
+     "number": 4,
+     "position": "środkowy",
+     "height": 201
     },
     {
      "firstName": "Hubert",
@@ -1093,6 +1110,14 @@
      "height": 198
     },
     {
+     "firstName": "Leon",
+     "lastName": "Dunin-Wąsowicz",
+     "country": "Polska",
+     "number": null,
+     "position": "środkowy",
+     "height": 215
+    },
+    {
      "firstName": "John",
      "lastName": "Egbunu",
      "country": "Nigeria",
@@ -1179,6 +1204,14 @@
      "number": 22,
      "position": "niski skrzydłowy / silny skrzydłowy",
      "height": 203
+    },
+    {
+     "firstName": "Jakub",
+     "lastName": "Urbaniak",
+     "country": "Polska",
+     "number": 7,
+     "position": "silny skrzydłowy",
+     "height": 205
     },
     {
      "firstName": "Adam",
@@ -1325,7 +1358,7 @@
      "lastName": "Twigg",
      "country": "Polska",
      "number": 15,
-     "position": "niski skrzydłowy / silny skrzydłowy",
+     "position": "silny skrzydłowy / środkowy",
      "height": 214
     },
     {
@@ -1527,6 +1560,14 @@
      "height": 206
     },
     {
+     "firstName": "Zac",
+     "lastName": "Cuthbertson",
+     "country": "Stany Zjednoczone",
+     "number": 40,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 201
+    },
+    {
      "firstName": "Gauthier",
      "lastName": "Denis",
      "country": "Francja",
@@ -1649,6 +1690,14 @@
      "number": 12,
      "position": "silny skrzydłowy",
      "height": 205
+    },
+    {
+     "firstName": "Javan",
+     "lastName": "Johnson",
+     "country": "Stany Zjednoczone",
+     "number": 1,
+     "position": "niski skrzydłowy / silny skrzydłowy",
+     "height": 198
     },
     {
      "firstName": "Mateusz",
@@ -1927,6 +1976,14 @@
      "height": 198
     },
     {
+     "firstName": "Stanisław",
+     "lastName": "Heliński",
+     "country": "Polska",
+     "number": 9,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 198
+    },
+    {
      "firstName": "Maksymilian",
      "lastName": "Leniec",
      "country": "Polska",
@@ -2159,6 +2216,12 @@
    "name": "Energa Czarni Słupsk",
    "coaches": [
     {
+     "firstName": "Aleksandar",
+     "lastName": "Jonchevski",
+     "country": "Macedonia Północna",
+     "role": "Trener"
+    },
+    {
      "firstName": "Krzysztof",
      "lastName": "Szablowski",
      "country": "Polska",
@@ -2219,6 +2282,14 @@
      "number": 25,
      "position": "silny skrzydłowy",
      "height": 206
+    },
+    {
+     "firstName": "Keeshawn",
+     "lastName": "Kellman",
+     "country": "Stany Zjednoczone",
+     "number": null,
+     "position": "środkowy",
+     "height": 203
     },
     {
      "firstName": "Aleksander",
@@ -2314,14 +2385,6 @@
     }
    ],
    "players": [
-    {
-     "firstName": "Timothy",
-     "lastName": "Adetukasi",
-     "country": "Wielka Brytania",
-     "number": 22,
-     "position": "niski skrzydłowy / silny skrzydłowy",
-     "height": 198
-    },
     {
      "firstName": "Michał",
      "lastName": "Aleksandrowicz",
