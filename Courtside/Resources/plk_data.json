@@ -2,7 +2,7 @@
  "source": "plk.pl",
  "league": "PGE Basket Liga",
  "season": "2026/27",
- "generatedAt": "2026-12-07T06:43:40",
+ "generatedAt": "2026-12-14T07:25:04",
  "club": {
   "id": 101,
   "name": "Arriva Lotto Twarde Pierniki Toruń"
@@ -175,7 +175,8 @@
    },
    "isHome": true,
    "timeTBD": false,
-   "url": "https://plk.pl/mecz/223538/arriva-lotto-twarde-pierniki-torun-vs-energa-czarni-slupsk"
+   "url": "https://plk.pl/mecz/223538/arriva-lotto-twarde-pierniki-torun-vs-energa-czarni-slupsk",
+   "score": "83:71"
   },
   {
    "id": 223544,
@@ -228,7 +229,7 @@
   {
    "id": 223568,
    "round": "14 kolejka",
-   "date": "2027-01-02T00:00:00",
+   "date": "2027-01-02T15:00:00",
    "home": {
     "id": 101,
     "name": "Arriva Lotto Twarde Pierniki Toruń"
@@ -244,7 +245,7 @@
   {
    "id": 223578,
    "round": "15 kolejka",
-   "date": "2027-01-08T00:00:00",
+   "date": "2027-01-08T20:15:00",
    "home": {
     "id": 121,
     "name": "AMW Arka Gdynia"
@@ -260,7 +261,7 @@
   {
    "id": 223582,
    "round": "16 kolejka",
-   "date": "2027-01-16T00:00:00",
+   "date": "2027-01-16T17:30:00",
    "home": {
     "id": 11257,
     "name": "Dziki Warszawa"
@@ -276,7 +277,7 @@
   {
    "id": 223596,
    "round": "17 kolejka",
-   "date": "2027-01-22T00:00:00",
+   "date": "2027-01-22T18:00:00",
    "home": {
     "id": 101,
     "name": "Arriva Lotto Twarde Pierniki Toruń"
@@ -308,7 +309,7 @@
   {
    "id": 223612,
    "round": "19 kolejka",
-   "date": "2027-02-06T00:00:00",
+   "date": "2027-02-06T12:30:00",
    "home": {
     "id": 943,
     "name": "King Szczecin"
@@ -324,7 +325,7 @@
   {
    "id": 223614,
    "round": "20 kolejka",
-   "date": "2027-02-11T00:00:00",
+   "date": "2027-02-11T19:00:00",
    "home": {
     "id": 101,
     "name": "Arriva Lotto Twarde Pierniki Toruń"
@@ -1080,6 +1081,12 @@
      "role": "Trener"
     },
     {
+     "firstName": "Luka",
+     "lastName": "Pavicevic",
+     "country": "Serbia",
+     "role": "Trener"
+    },
+    {
      "firstName": "Jacek",
      "lastName": "Winnicki",
      "country": "Polska",
@@ -1196,6 +1203,14 @@
      "number": 10,
      "position": "rozgrywający / rzucający",
      "height": 193
+    },
+    {
+     "firstName": "Anthony",
+     "lastName": "Slaughter",
+     "country": "Polska",
+     "number": 4,
+     "position": "rozgrywający / rzucający",
+     "height": 191
     },
     {
      "firstName": "Tymoteusz",
@@ -1886,6 +1901,14 @@
      "height": 205
     },
     {
+     "firstName": "John",
+     "lastName": "Newman III",
+     "country": "Stany Zjednoczone",
+     "number": 7,
+     "position": "rzucający / niski skrzydłowy",
+     "height": 196
+    },
+    {
      "firstName": "Martin",
      "lastName": "Peterka",
      "country": "Czechy",
@@ -1979,7 +2002,7 @@
      "firstName": "Stanisław",
      "lastName": "Heliński",
      "country": "Polska",
-     "number": 9,
+     "number": 18,
      "position": "rzucający / niski skrzydłowy",
      "height": 198
     },
@@ -2222,12 +2245,6 @@
      "role": "Trener"
     },
     {
-     "firstName": "Krzysztof",
-     "lastName": "Szablowski",
-     "country": "Polska",
-     "role": "Trener"
-    },
-    {
      "firstName": "Łukasz",
      "lastName": "Seweryn",
      "country": "Polska",
@@ -2268,14 +2285,6 @@
      "height": 188
     },
     {
-     "firstName": "Dominic",
-     "lastName": "Green",
-     "country": "Stany Zjednoczone",
-     "number": 1,
-     "position": "niski skrzydłowy",
-     "height": 198
-    },
-    {
      "firstName": "Dominik",
      "lastName": "Grudziński",
      "country": "Polska",
@@ -2287,7 +2296,7 @@
      "firstName": "Keeshawn",
      "lastName": "Kellman",
      "country": "Stany Zjednoczone",
-     "number": null,
+     "number": 3,
      "position": "środkowy",
      "height": 203
     },
@@ -2338,14 +2347,6 @@
      "number": 12,
      "position": "silny skrzydłowy",
      "height": 195
-    },
-    {
-     "firstName": "Demond",
-     "lastName": "Robinson Jr",
-     "country": "Stany Zjednoczone",
-     "number": 0,
-     "position": "środkowy",
-     "height": 205
     },
     {
      "firstName": "Daniel",
@@ -2432,14 +2433,6 @@
      "number": 13,
      "position": "rzucający",
      "height": 193
-    },
-    {
-     "firstName": "Michał",
-     "lastName": "Jasiński",
-     "country": "Polska",
-     "number": null,
-     "position": "rzucający",
-     "height": 189
     },
     {
      "firstName": "Grzegorz",
